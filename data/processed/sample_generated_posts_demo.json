@@ -1,0 +1,170 @@
+{
+  "_meta": {
+    "note": "DEMO ONLY — these 3 personas' posts were authored directly by Claude (acting as the generation engine) to validate the prompt design & output schema, since this sandbox has no LLM API key configured. Use scripts/04_generate_posts.py with your own API key to generate the full cohort programmatically. Post content is illustrative synthetic text, not derived from any real individual.",
+    "schema": ["persona_id", "t", "event_id", "event_label", "latent_state", "timestamp", "posts"]
+  },
+  "samples": [
+    {
+      "persona_id": "bb114a2e4b544b59969dc7cde175b39a",
+      "persona_summary": "39F, married->separating, homemaker, Ang Mo Kio, budgeting-obsessed, hosts community events",
+      "timeline": [
+        {
+          "t": 0, "event_id": "baseline", "event_label": "Baseline", "latent_state": 0.0,
+          "timestamp": "2025-01-05",
+          "posts": [
+            "Finally got the whole month's expenses balanced to the last cent. Small wins count too 😌 #householdbudget",
+            "Prepping for the residents' committee meet-up this weekend, always feels good to have something to organise for."
+          ]
+        },
+        {
+          "t": 1, "event_id": "divorce_separation", "event_label": "Divorce / separation", "latent_state": -9.0,
+          "timestamp": "2025-01-26",
+          "posts": [
+            "Didn't think I'd be typing this out loud but. things are ending at home. can't focus on the spreadsheet today, first time in years.",
+            "People keep asking if I'm ok. I say yes because what else do you say at 11pm on a Tuesday.",
+            "Cancelled the block party planning call. Just can't right now, sorry to the committee."
+          ]
+        },
+        {
+          "t": 2, "event_id": "job_loss", "event_label": "Sudden job loss / retrenchment", "latent_state": -10.0,
+          "timestamp": "2025-02-16",
+          "posts": [
+            "Ok so on top of everything, the part-time admin gig let me go this week too. Timing, huh.",
+            "Haven't left the flat in three days except for groceries. The budgeting app just shows red everywhere now and I can't even open it.",
+            "Sorry if I've gone quiet in the group chat. Just need some time."
+          ]
+        },
+        {
+          "t": 3, "event_id": "chronic_health_diagnosis", "event_label": "New chronic health diagnosis", "latent_state": -10.0,
+          "timestamp": "2025-03-09",
+          "posts": [
+            "Doctor mentioned some numbers I don't want to think about right now. Adding it to the pile I guess.",
+            "Everything at once feels like a lot. Trying to just get through each day at this point, not really planning ahead anymore."
+          ]
+        },
+        {
+          "t": 4, "event_id": "relocation", "event_label": "Relocation / moving house", "latent_state": -7.5,
+          "timestamp": "2025-03-30",
+          "posts": [
+            "Packing up 12 years of a home into boxes is its own special kind of exhausting.",
+            "Smaller place now but at least it's quiet. Might actually be what I need for a bit.",
+            "Unpacked the kitchen stuff first. Cooked a proper meal for the first time in weeks. Small thing but it helped."
+          ]
+        },
+        {
+          "t": 5, "event_id": "followup", "event_label": "Follow-up (no new event)", "latent_state": -3.75,
+          "timestamp": "2025-04-20",
+          "posts": [
+            "Went back to the community centre today, just to observe, not to organise anything. Baby steps.",
+            "Still not 100% but the fog is lifting a bit. Thanks to the few friends who kept checking in even when I didn't reply."
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "dd8154e4d83d4601815fa97bb2374a0e",
+      "persona_summary": "39M, married, ex-manufacturing manager, Sengkang, recovery arc",
+      "timeline": [
+        {
+          "t": 0, "event_id": "baseline", "event_label": "Baseline", "latent_state": 0.0,
+          "timestamp": "2025-01-05",
+          "posts": [
+            "2am production metrics check again lol. Old habits. At least the numbers looked good this week."
+          ]
+        },
+        {
+          "t": 1, "event_id": "job_loss", "event_label": "Sudden job loss / retrenchment", "latent_state": -8.0,
+          "timestamp": "2025-01-26",
+          "posts": [
+            "15 years at the plant and it ends with a 10 min call. Still processing this one.",
+            "Told my wife over dinner. She was calm about it which somehow made me feel worse, like she'd been expecting it.",
+            "Keep opening my laptop out of habit and closing it again. Don't know what I'm even looking for."
+          ]
+        },
+        {
+          "t": 2, "event_id": "caregiving_burden", "event_label": "New caregiving responsibility for aging parent", "latent_state": -10.0,
+          "timestamp": "2025-02-16",
+          "posts": [
+            "Mum's condition means someone needs to be around more now. Guess unemployment has one silver lining, more hours in the day, none of them feel good though.",
+            "Some days it's just appointments, meds, forms. Haven't really had a moment to sit with how I'm doing about my own situation."
+          ]
+        },
+        {
+          "t": 3, "event_id": "renewed_purpose", "event_label": "Started a new meaningful project / volunteering role", "latent_state": -1.0,
+          "timestamp": "2025-03-09",
+          "posts": [
+            "Started helping out at the community workshop on lean-process basics for small business owners. Didn't expect it but it's been good for me.",
+            "Someone thanked me after the session today for actually explaining things clearly. Been a while since I felt useful like that."
+          ]
+        },
+        {
+          "t": 4, "event_id": "promotion", "event_label": "Promotion / career advancement", "latent_state": 4.5,
+          "timestamp": "2025-03-30",
+          "posts": [
+            "Offer came in — ops lead at a smaller firm, less prestige than before but honestly the right pace for where I'm at.",
+            "Told mum first. She just said 'good, but don't work like last time.' Fair point."
+          ]
+        },
+        {
+          "t": 5, "event_id": "followup", "event_label": "Follow-up (no new event)", "latent_state": 2.25,
+          "timestamp": "2025-04-20",
+          "posts": [
+            "Three weeks into the new role. Still doing the 2am metrics check sometimes but trying to dial it back."
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "bb1c0c81c8e2404f8ae85893885b6c97",
+      "persona_summary": "26M, single->engaged, retail associate, Bedok, mixed trajectory ending positive",
+      "timeline": [
+        {
+          "t": 0, "event_id": "baseline", "event_label": "Baseline", "latent_state": 0.0,
+          "timestamp": "2025-01-05",
+          "posts": [
+            "Store hit target again this month. Manager hinted at the supervisor role opening up soon 👀"
+          ]
+        },
+        {
+          "t": 1, "event_id": "job_loss", "event_label": "Sudden job loss / retrenchment", "latent_state": -8.0,
+          "timestamp": "2025-01-26",
+          "posts": [
+            "Store's closing down. Whole outlet, not just me. Doesn't make it feel less personal though.",
+            "Was so close to that supervisor bump too. Feels like a joke honestly."
+          ]
+        },
+        {
+          "t": 2, "event_id": "career_goal_setback", "event_label": "Missed a stated career/certification goal", "latent_state": -8.6,
+          "timestamp": "2025-02-16",
+          "posts": [
+            "Didn't get to sit for the retail ops cert exam this round either, lost the study momentum after everything.",
+            "Anime backlog is the only thing keeping me sane rn not gonna lie."
+          ]
+        },
+        {
+          "t": 3, "event_id": "relocation", "event_label": "Relocation / moving house", "latent_state": -6.73,
+          "timestamp": "2025-03-09",
+          "posts": [
+            "Moving back to my parents' place for a while to save money. Not how I pictured 26 going.",
+            "It's fine, just an adjustment. At least mum's cooking is a plus."
+          ]
+        },
+        {
+          "t": 4, "event_id": "marriage", "event_label": "Marriage", "latent_state": 2.63,
+          "timestamp": "2025-03-30",
+          "posts": [
+            "Ok this year has been WILD but — we're engaged 💍 she stuck around through the mess and I don't take that lightly.",
+            "Found a new associate role too, smaller company but decent people. Things are looking up for real this time."
+          ]
+        },
+        {
+          "t": 5, "event_id": "followup", "event_label": "Follow-up (no new event)", "latent_state": 1.32,
+          "timestamp": "2025-04-20",
+          "posts": [
+            "Wedding planning is its own chaos but a good kind. Signed up for the retail ops cert again too, third time's the charm."
+          ]
+        }
+      ]
+    }
+  ]
+}

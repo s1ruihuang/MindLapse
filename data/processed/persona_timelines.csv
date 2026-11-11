@@ -1,0 +1,120 @@
+persona_id,t,event_id,event_label,category,impact,latent_state
+bb114a2e4b544b59969dc7cde175b39a,0,baseline,Baseline (no event),baseline,0,0.0
+bb114a2e4b544b59969dc7cde175b39a,1,divorce_separation,Divorce / separation,relationship,-9,-9.0
+bb114a2e4b544b59969dc7cde175b39a,2,job_loss,Sudden job loss / retrenchment,career,-8,-10.0
+bb114a2e4b544b59969dc7cde175b39a,3,chronic_health_diagnosis,New chronic health diagnosis,health,-7,-10.0
+bb114a2e4b544b59969dc7cde175b39a,4,relocation,Relocation / moving house,life_transition,-2,-7.5
+bb114a2e4b544b59969dc7cde175b39a,5,followup,Follow-up (no new event),followup,0,-3.75
+dd8154e4d83d4601815fa97bb2374a0e,0,baseline,Baseline (no event),baseline,0,0.0
+dd8154e4d83d4601815fa97bb2374a0e,1,job_loss,Sudden job loss / retrenchment,career,-8,-8.0
+dd8154e4d83d4601815fa97bb2374a0e,2,caregiving_burden,New caregiving responsibility for aging parent,family,-6,-10.0
+dd8154e4d83d4601815fa97bb2374a0e,3,renewed_purpose,Started a new meaningful project / volunteering role,life_transition,4,-1.0
+dd8154e4d83d4601815fa97bb2374a0e,4,promotion,Promotion / career advancement,career,5,4.5
+dd8154e4d83d4601815fa97bb2374a0e,5,followup,Follow-up (no new event),followup,0,2.25
+bb1c0c81c8e2404f8ae85893885b6c97,0,baseline,Baseline (no event),baseline,0,0.0
+bb1c0c81c8e2404f8ae85893885b6c97,1,job_loss,Sudden job loss / retrenchment,career,-8,-8.0
+bb1c0c81c8e2404f8ae85893885b6c97,2,career_goal_setback,Missed a stated career/certification goal,career,-4,-8.6
+bb1c0c81c8e2404f8ae85893885b6c97,3,relocation,Relocation / moving house,life_transition,-2,-6.73
+bb1c0c81c8e2404f8ae85893885b6c97,4,marriage,Marriage,relationship,6,2.63
+bb1c0c81c8e2404f8ae85893885b6c97,5,followup,Follow-up (no new event),followup,0,1.32
+dd95514790e84ffa9973475cfc706660,0,baseline,Baseline (no event),baseline,0,0.0
+dd95514790e84ffa9973475cfc706660,1,job_loss,Sudden job loss / retrenchment,career,-8,-8.0
+dd95514790e84ffa9973475cfc706660,2,relocation,Relocation / moving house,life_transition,-2,-6.4
+dd95514790e84ffa9973475cfc706660,3,renewed_purpose,Started a new meaningful project / volunteering role,life_transition,4,0.8
+dd95514790e84ffa9973475cfc706660,4,promotion,Promotion / career advancement,career,5,5.4
+dd95514790e84ffa9973475cfc706660,5,followup,Follow-up (no new event),followup,0,2.7
+d24b5f578ae64648ac9fdba6df96dbd3,0,baseline,Baseline (no event),baseline,0,0.0
+d24b5f578ae64648ac9fdba6df96dbd3,1,financial_strain,Sudden financial strain / debt,life_transition,-6,-6.0
+d24b5f578ae64648ac9fdba6df96dbd3,2,career_goal_setback,Missed a stated career/certification goal,career,-4,-7.45
+d24b5f578ae64648ac9fdba6df96dbd3,3,promotion,Promotion / career advancement,career,5,1.28
+d24b5f578ae64648ac9fdba6df96dbd3,4,marriage,Marriage,relationship,6,6.64
+d24b5f578ae64648ac9fdba6df96dbd3,5,followup,Follow-up (no new event),followup,0,3.32
+2fe149f1c59e47daa5e6ae0881ffef93,0,baseline,Baseline (no event),baseline,0,0.0
+2fe149f1c59e47daa5e6ae0881ffef93,1,divorce_separation,Divorce / separation,relationship,-9,-9.0
+2fe149f1c59e47daa5e6ae0881ffef93,2,job_loss,Sudden job loss / retrenchment,career,-8,-10.0
+2fe149f1c59e47daa5e6ae0881ffef93,3,chronic_health_diagnosis,New chronic health diagnosis,health,-7,-10.0
+2fe149f1c59e47daa5e6ae0881ffef93,4,financial_strain,Sudden financial strain / debt,life_transition,-6,-10.0
+2fe149f1c59e47daa5e6ae0881ffef93,5,followup,Follow-up (no new event),followup,0,-5.0
+4072017682754942b6b6718f6e1f1078,0,baseline,Baseline (no event),baseline,0,0.0
+4072017682754942b6b6718f6e1f1078,1,job_loss,Sudden job loss / retrenchment,career,-8,-8.0
+4072017682754942b6b6718f6e1f1078,2,caregiving_burden,New caregiving responsibility for aging parent,family,-6,-10.0
+4072017682754942b6b6718f6e1f1078,3,career_goal_setback,Missed a stated career/certification goal,career,-4,-9.75
+4072017682754942b6b6718f6e1f1078,4,renewed_purpose,Started a new meaningful project / volunteering role,life_transition,4,-0.88
+4072017682754942b6b6718f6e1f1078,5,followup,Follow-up (no new event),followup,0,-0.44
+30881937a8a74d8d86648a8d644d5c58,0,baseline,Baseline (no event),baseline,0,0.0
+30881937a8a74d8d86648a8d644d5c58,1,bereavement_spouse,Bereavement of spouse,relationship,-10,-10.0
+30881937a8a74d8d86648a8d644d5c58,2,caregiving_burden,New caregiving responsibility for aging parent,family,-6,-10.0
+30881937a8a74d8d86648a8d644d5c58,3,financial_strain,Sudden financial strain / debt,life_transition,-6,-10.0
+30881937a8a74d8d86648a8d644d5c58,4,promotion,Promotion / career advancement,career,5,0.0
+30881937a8a74d8d86648a8d644d5c58,5,followup,Follow-up (no new event),followup,0,0.0
+f989376a388b4fe49074e23fdbbf5e37,0,baseline,Baseline (no event),baseline,0,0.0
+f989376a388b4fe49074e23fdbbf5e37,1,chronic_health_diagnosis,New chronic health diagnosis,health,-7,-7.0
+f989376a388b4fe49074e23fdbbf5e37,2,financial_strain,Sudden financial strain / debt,life_transition,-6,-10.0
+f989376a388b4fe49074e23fdbbf5e37,3,promotion,Promotion / career advancement,career,5,0.0
+f989376a388b4fe49074e23fdbbf5e37,4,marriage,Marriage,relationship,6,6.0
+f989376a388b4fe49074e23fdbbf5e37,5,followup,Follow-up (no new event),followup,0,3.0
+909898bdd7e045fdb674a3ed84e45f28,0,baseline,Baseline (no event),baseline,0,0.0
+909898bdd7e045fdb674a3ed84e45f28,1,bereavement_spouse,Bereavement of spouse,relationship,-10,-10.0
+909898bdd7e045fdb674a3ed84e45f28,2,chronic_health_diagnosis,New chronic health diagnosis,health,-7,-10.0
+909898bdd7e045fdb674a3ed84e45f28,3,relocation,Relocation / moving house,life_transition,-2,-7.5
+909898bdd7e045fdb674a3ed84e45f28,4,renewed_purpose,Started a new meaningful project / volunteering role,life_transition,4,0.25
+909898bdd7e045fdb674a3ed84e45f28,5,followup,Follow-up (no new event),followup,0,0.12
+81d2406971004968a124d9b23392e7d5,0,baseline,Baseline (no event),baseline,0,0.0
+81d2406971004968a124d9b23392e7d5,1,caregiving_burden,New caregiving responsibility for aging parent,family,-6,-6.0
+81d2406971004968a124d9b23392e7d5,2,retirement,Retirement transition,career,-3,-6.9
+81d2406971004968a124d9b23392e7d5,3,child_leaving_home,Child leaving home / empty nest,family,-3,-7.14
+81d2406971004968a124d9b23392e7d5,4,renewed_purpose,Started a new meaningful project / volunteering role,life_transition,4,0.43
+81d2406971004968a124d9b23392e7d5,5,followup,Follow-up (no new event),followup,0,0.22
+8f485ae5a10948ae93547aff0d6dfbe9,0,baseline,Baseline (no event),baseline,0,0.0
+8f485ae5a10948ae93547aff0d6dfbe9,1,chronic_health_diagnosis,New chronic health diagnosis,health,-7,-7.0
+8f485ae5a10948ae93547aff0d6dfbe9,2,child_leaving_home,Child leaving home / empty nest,family,-3,-7.2
+8f485ae5a10948ae93547aff0d6dfbe9,3,renewed_purpose,Started a new meaningful project / volunteering role,life_transition,4,0.4
+8f485ae5a10948ae93547aff0d6dfbe9,4,promotion,Promotion / career advancement,career,5,5.2
+8f485ae5a10948ae93547aff0d6dfbe9,5,followup,Follow-up (no new event),followup,0,2.6
+98a3e5752be446ebaca994b8a390b290,0,baseline,Baseline (no event),baseline,0,0.0
+98a3e5752be446ebaca994b8a390b290,1,chronic_health_diagnosis,New chronic health diagnosis,health,-7,-7.0
+98a3e5752be446ebaca994b8a390b290,2,financial_strain,Sudden financial strain / debt,life_transition,-6,-10.0
+98a3e5752be446ebaca994b8a390b290,3,relocation,Relocation / moving house,life_transition,-2,-7.5
+98a3e5752be446ebaca994b8a390b290,4,renewed_purpose,Started a new meaningful project / volunteering role,life_transition,4,0.25
+98a3e5752be446ebaca994b8a390b290,5,followup,Follow-up (no new event),followup,0,0.12
+83c6b8361faa4723b0dd01e819f2df90,0,baseline,Baseline (no event),baseline,0,0.0
+83c6b8361faa4723b0dd01e819f2df90,1,financial_strain,Sudden financial strain / debt,life_transition,-6,-6.0
+83c6b8361faa4723b0dd01e819f2df90,2,career_goal_setback,Missed a stated career/certification goal,career,-4,-7.45
+83c6b8361faa4723b0dd01e819f2df90,3,relocation,Relocation / moving house,life_transition,-2,-6.1
+83c6b8361faa4723b0dd01e819f2df90,4,promotion,Promotion / career advancement,career,5,1.95
+83c6b8361faa4723b0dd01e819f2df90,5,followup,Follow-up (no new event),followup,0,0.98
+d792702ec018494e8e49c69120759408,0,baseline,Baseline (no event),baseline,0,0.0
+d792702ec018494e8e49c69120759408,1,job_loss,Sudden job loss / retrenchment,career,-8,-8.0
+d792702ec018494e8e49c69120759408,2,financial_strain,Sudden financial strain / debt,life_transition,-6,-10.0
+d792702ec018494e8e49c69120759408,3,career_goal_setback,Missed a stated career/certification goal,career,-4,-9.75
+d792702ec018494e8e49c69120759408,4,renewed_purpose,Started a new meaningful project / volunteering role,life_transition,4,-0.88
+d792702ec018494e8e49c69120759408,5,followup,Follow-up (no new event),followup,0,-0.44
+50645de2208741399847d23a70c99ba8,0,baseline,Baseline (no event),baseline,0,0.0
+50645de2208741399847d23a70c99ba8,1,chronic_health_diagnosis,New chronic health diagnosis,health,-7,-7.0
+50645de2208741399847d23a70c99ba8,2,caregiving_burden,New caregiving responsibility for aging parent,family,-6,-10.0
+50645de2208741399847d23a70c99ba8,3,financial_strain,Sudden financial strain / debt,life_transition,-6,-10.0
+50645de2208741399847d23a70c99ba8,4,renewed_purpose,Started a new meaningful project / volunteering role,life_transition,4,-1.0
+50645de2208741399847d23a70c99ba8,5,followup,Follow-up (no new event),followup,0,-0.5
+1a7928b09a7b4c5dbf33130a4549e2e5,0,baseline,Baseline (no event),baseline,0,0.0
+1a7928b09a7b4c5dbf33130a4549e2e5,1,bereavement_spouse,Bereavement of spouse,relationship,-10,-10.0
+1a7928b09a7b4c5dbf33130a4549e2e5,2,caregiving_burden,New caregiving responsibility for aging parent,family,-6,-10.0
+1a7928b09a7b4c5dbf33130a4549e2e5,3,child_leaving_home,Child leaving home / empty nest,family,-3,-9.0
+1a7928b09a7b4c5dbf33130a4549e2e5,4,renewed_purpose,Started a new meaningful project / volunteering role,life_transition,4,-0.5
+1a7928b09a7b4c5dbf33130a4549e2e5,5,followup,Follow-up (no new event),followup,0,-0.25
+d10796d3344a4c69ab28f82467941225,0,baseline,Baseline (no event),baseline,0,0.0
+d10796d3344a4c69ab28f82467941225,1,bereavement_spouse,Bereavement of spouse,relationship,-10,-10.0
+d10796d3344a4c69ab28f82467941225,2,job_loss,Sudden job loss / retrenchment,career,-8,-10.0
+d10796d3344a4c69ab28f82467941225,3,chronic_health_diagnosis,New chronic health diagnosis,health,-7,-10.0
+d10796d3344a4c69ab28f82467941225,4,promotion,Promotion / career advancement,career,5,0.0
+d10796d3344a4c69ab28f82467941225,5,followup,Follow-up (no new event),followup,0,0.0
+a2d66162e29f420aa93c670a41eb4fd2,0,baseline,Baseline (no event),baseline,0,0.0
+a2d66162e29f420aa93c670a41eb4fd2,1,bereavement_spouse,Bereavement of spouse,relationship,-10,-10.0
+a2d66162e29f420aa93c670a41eb4fd2,2,chronic_health_diagnosis,New chronic health diagnosis,health,-7,-10.0
+a2d66162e29f420aa93c670a41eb4fd2,3,renewed_purpose,Started a new meaningful project / volunteering role,life_transition,4,-1.0
+a2d66162e29f420aa93c670a41eb4fd2,4,followup,Follow-up (no new event),followup,0,-0.5
+88bf369119dd4a5f8835f8b7532dbaad,0,baseline,Baseline (no event),baseline,0,0.0
+88bf369119dd4a5f8835f8b7532dbaad,1,bereavement_spouse,Bereavement of spouse,relationship,-10,-10.0
+88bf369119dd4a5f8835f8b7532dbaad,2,chronic_health_diagnosis,New chronic health diagnosis,health,-7,-10.0
+88bf369119dd4a5f8835f8b7532dbaad,3,retirement,Retirement transition,career,-3,-9.5
+88bf369119dd4a5f8835f8b7532dbaad,4,relocation,Relocation / moving house,life_transition,-2,-7.23
+88bf369119dd4a5f8835f8b7532dbaad,5,followup,Follow-up (no new event),followup,0,-3.61

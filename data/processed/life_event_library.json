@@ -1,0 +1,169 @@
+[
+  {
+    "event_id": "job_loss",
+    "category": "career",
+    "label": "Sudden job loss / retrenchment",
+    "impact": -8,
+    "min_age": 20,
+    "max_age": 65,
+    "eligible_marital": null,
+    "eligible_occupation": null,
+    "decay_modifier": 0.6
+  },
+  {
+    "event_id": "job_search_rejection",
+    "category": "career",
+    "label": "Repeated rejection in job search",
+    "impact": -5,
+    "min_age": 18,
+    "max_age": 40,
+    "eligible_marital": null,
+    "eligible_occupation": [
+      "Unemployed"
+    ],
+    "decay_modifier": 0.8
+  },
+  {
+    "event_id": "promotion",
+    "category": "career",
+    "label": "Promotion / career advancement",
+    "impact": 5,
+    "min_age": 22,
+    "max_age": 60,
+    "eligible_marital": null,
+    "eligible_occupation": null,
+    "decay_modifier": 1.0
+  },
+  {
+    "event_id": "career_goal_setback",
+    "category": "career",
+    "label": "Missed a stated career/certification goal",
+    "impact": -4,
+    "min_age": 20,
+    "max_age": 55,
+    "eligible_marital": null,
+    "eligible_occupation": null,
+    "decay_modifier": 0.85
+  },
+  {
+    "event_id": "retirement",
+    "category": "career",
+    "label": "Retirement transition",
+    "impact": -3,
+    "min_age": 60,
+    "max_age": 75,
+    "eligible_marital": null,
+    "eligible_occupation": [
+      "Retired"
+    ],
+    "decay_modifier": 0.7
+  },
+  {
+    "event_id": "divorce_separation",
+    "category": "relationship",
+    "label": "Divorce / separation",
+    "impact": -9,
+    "min_age": 25,
+    "max_age": 70,
+    "eligible_marital": [
+      "Married"
+    ],
+    "eligible_occupation": null,
+    "decay_modifier": 0.5
+  },
+  {
+    "event_id": "marriage",
+    "category": "relationship",
+    "label": "Marriage",
+    "impact": 6,
+    "min_age": 22,
+    "max_age": 55,
+    "eligible_marital": [
+      "Single"
+    ],
+    "eligible_occupation": null,
+    "decay_modifier": 1.0
+  },
+  {
+    "event_id": "bereavement_spouse",
+    "category": "relationship",
+    "label": "Bereavement of spouse",
+    "impact": -10,
+    "min_age": 45,
+    "max_age": 100,
+    "eligible_marital": [
+      "Married"
+    ],
+    "eligible_occupation": null,
+    "decay_modifier": 0.35
+  },
+  {
+    "event_id": "child_leaving_home",
+    "category": "family",
+    "label": "Child leaving home / empty nest",
+    "impact": -3,
+    "min_age": 45,
+    "max_age": 70,
+    "eligible_marital": [
+      "Married",
+      "Divorced/Separated"
+    ],
+    "eligible_occupation": null,
+    "decay_modifier": 0.8
+  },
+  {
+    "event_id": "caregiving_burden",
+    "category": "family",
+    "label": "New caregiving responsibility for aging parent",
+    "impact": -6,
+    "min_age": 35,
+    "max_age": 65,
+    "eligible_marital": null,
+    "eligible_occupation": null,
+    "decay_modifier": 0.7
+  },
+  {
+    "event_id": "chronic_health_diagnosis",
+    "category": "health",
+    "label": "New chronic health diagnosis",
+    "impact": -7,
+    "min_age": 30,
+    "max_age": 100,
+    "eligible_marital": null,
+    "eligible_occupation": null,
+    "decay_modifier": 0.6
+  },
+  {
+    "event_id": "financial_strain",
+    "category": "life_transition",
+    "label": "Sudden financial strain / debt",
+    "impact": -6,
+    "min_age": 20,
+    "max_age": 70,
+    "eligible_marital": null,
+    "eligible_occupation": null,
+    "decay_modifier": 0.75
+  },
+  {
+    "event_id": "relocation",
+    "category": "life_transition",
+    "label": "Relocation / moving house",
+    "impact": -2,
+    "min_age": 18,
+    "max_age": 80,
+    "eligible_marital": null,
+    "eligible_occupation": null,
+    "decay_modifier": 0.9
+  },
+  {
+    "event_id": "renewed_purpose",
+    "category": "life_transition",
+    "label": "Started a new meaningful project / volunteering role",
+    "impact": 4,
+    "min_age": 18,
+    "max_age": 100,
+    "eligible_marital": null,
+    "eligible_occupation": null,
+    "decay_modifier": 1.0
+  }
+]
