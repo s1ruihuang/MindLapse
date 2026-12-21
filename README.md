@@ -61,7 +61,7 @@ mhsm_project/
    plausible for that persona, samples 3-5 events, and simulates a simple
    decaying latent psychological state trajectory:
    `state[t] = state[t-1] * (1 - decay_rate) + impact[t]`.
-   This numeric trajectory is the target that Day 2's LLM generation step
+   This numeric trajectory is the target that LLM generation step
    will narrate into actual social-media-style posts, and that Day 3's
    validation step will try to recover via change-point detection /
    sentiment scoring on the generated text.
@@ -89,8 +89,7 @@ python scripts/03_assign_timelines.py
 
 - Life-event eligibility rules and impact scores are researcher-defined
   approximations, not derived from clinical data — flag this explicitly
-  as a limitation, and consider a sensitivity analysis (Day 3, if time
-  allows) showing results hold across plausible variations of the impact
+  as a limitation, and consider a sensitivity analysis showing results hold across plausible variations of the impact
   scores.
 - The 20-row demo sample used in this sandbox has some free-text fields
   manually shortened from the original (truncated in the HF dataset
