@@ -3,7 +3,7 @@
 Data pipeline (Day 1) for: *simulating persona-conditioned, life-event-driven
 psychological state trajectories* using `nvidia/Nemotron-Personas-Singapore`
 as the population seed, to be narrated into longitudinal synthetic
-social-media posts on Day 2 (LLM generation) and evaluated on Day 3.
+social-media posts.
 
 ## Status
 
